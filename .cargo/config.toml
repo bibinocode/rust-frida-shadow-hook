@@ -1,0 +1,11 @@
+[build]
+target = "aarch64-linux-android"
+
+[target.aarch64-linux-android]
+linker = "E:/Android/SDK/ndk/29.0.14206865/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android33-clang.cmd"
+ar = "E:/Android/SDK/ndk/29.0.14206865/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
+rustflags = ["-l","clang_rt.builtins-aarch64-android","-L","E:/Android/SDK/ndk/29.0.14206865/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux"]
+
+[env]
+CC_aarch64-linux-android = "E:/Android/SDK/ndk/29.0.14206865/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android33-clang.cmd"
+BINDGEN_EXTRA_CLANG_ARGS = "--sysroot=E:/Android/SDK/ndk/29.0.14206865/toolchains/llvm/prebuilt/windows-x86_64/sysroot/"
